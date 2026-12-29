@@ -1,0 +1,3 @@
+# Security policy
+
+Report potential security failures through the repository's private vulnerability reporting interface if available. Do not post credentials, personal information, or active exploit details to public issues. The application is static; query text remains in memory and is inserted by textContent, never HTML. The content security policy restricts scripts, styles and images to the same origin, prohibits object embedding, external base changes and native form submission. Pinned workflow action references, bounded runtime and no runtime dependencies reduce supply-chain surface. Browser fixtures assert local-only requests. Contributor changes should preserve this privacy model and use a non-sensitive synthetic reproduction.
