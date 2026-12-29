@@ -1,0 +1,3 @@
+# Provenance
+
+The public Framer [Reader listing](https://www.framer.com/marketplace/templates/74343/) was consulted solely as a reference to broad editorial hierarchy, restrained typography and clear reading layouts. No source, written copy, art, template download or marketplace license was obtained or reused. All three prose passages, code and the index-plate illustration are independently created for this demonstration. The name is fictional and does not represent a functioning publisher, editorial client or Framer affiliation. The project does not collect or send data. No license grant or registry/release publication is asserted.
